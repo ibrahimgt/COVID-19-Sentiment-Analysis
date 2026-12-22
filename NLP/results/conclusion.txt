@@ -1,0 +1,1 @@
+BERT-Tiny led on held-out macro F1 (0.8132 versus 0.8077). Pretrained representations and attention across words may help interpret ambiguous terms. These explanations would need controlled experiments. The rise in recurrent validation loss after epoch two suggests overfitting. Early stopping monitored epochs three through five, so an earlier checkpoint is worth testing.

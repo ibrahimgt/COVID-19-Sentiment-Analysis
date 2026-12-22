@@ -1,0 +1,41 @@
+   UserName  ...           Sentiment
+0      3799  ...             Neutral
+1      3800  ...            Positive
+2      3801  ...            Positive
+3      3802  ...            Positive
+4      3803  ...  Extremely Negative
+
+[5 rows x 6 columns] (41157, 6)
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 41157 entries, 0 to 41156
+Data columns (total 6 columns):
+ #   Column         Non-Null Count  Dtype 
+---  ------         --------------  ----- 
+ 0   UserName       41157 non-null  int64 
+ 1   ScreenName     41157 non-null  int64 
+ 2   Location       32567 non-null  object
+ 3   TweetAt        41157 non-null  object
+ 4   OriginalTweet  41157 non-null  object
+ 5   Sentiment      41157 non-null  object
+dtypes: int64(2), object(4)
+memory usage: 1.9+ MB
+Sentiment
+Positive              11422
+Negative               9917
+Neutral                7713
+Extremely Positive     6624
+Extremely Negative     5481
+Name: count, dtype: int64
+Label
+Positive    18046
+Negative    15398
+Neutral      7713
+Name: count, dtype: int64 Label
+Positive    0.438467
+Negative    0.374128
+Neutral     0.187404
+Name: count, dtype: float64
+{0: 'Negative', 1: 'Neutral', 2: 'Positive'}
+Train (28809, 2)
+Validation (4116, 2)
+Test (8232, 2)

@@ -1,12 +1,46 @@
-# LSTM + BERT-Tiny
-الموديلين متدربين. فكي الضغط وافتحي التيرمينال في فولدر المشروع. استخدمي Python 3.12 في بيئة جديدة وشغلي الأوامر دي بالترتيب.
+# COVID-19 Sentiment Analysis
 
-~~~bash
-python -m pip install -r requirements.txt
+## Project Overview
+This project analyzes COVID-19 tweets and classifies their sentiment into three categories:
+- Positive
+- Negative
+- Neutral
+
+## Models Used
+- LSTM (Long Short-Term Memory)
+- BERT-Tiny (Transformer-based model)
+
+## Technologies
+- Python
+- TensorFlow
+- PyTorch
+- Transformers
+- NLTK
+- Streamlit
+- Scikit-learn
+
+## Results
+
+| Model | Accuracy |
+|-------|----------|
+| LSTM | 82.14% |
+| BERT-Tiny | 82.40% |
+
+## Project Structure
+- app.py - Streamlit application
+- clean.py - Text preprocessing
+- Sentiment.ipynb - Model training and evaluation
+- saved_models/ - Trained models
+- results/ - Evaluation results
+- requirements.txt - Required libraries
+
+## Installation
+
+```bash
+pip install -r requirements.txt
 python -m nltk.downloader stopwords wordnet
-python -m streamlit run app.py
-~~~
+streamlit run app.py
+```
 
-اكتبي تغريدة بالإنجليزي واختاري الموديل واضغطي Predict. النسب دي ثقة الموديل وممكن يغلط. للتجربة جربي I am not happy with the food shortage.
-
-لإعادة التدريب بس، نزلي Corona_NLP_train.csv من رابط Kaggle في أول النوتبوك وحطيه جنبها وشغلي jupyter notebook. اعملي نسخة قبل التدريب لأن الملفات هتتكتب من جديد. الأرقام والصور في آخر النوتبوك تخص التشغيل الأصلي. النسختين بيستخدموا نفس نموذج BERT-Tiny المتدرب ونفس بيانات الاختبار عشان نقارن التغيير في الشبكة المتكررة. مفيش Simple RNN لأنه اختياري.
+## Conclusion
+BERT-Tiny achieved slightly higher accuracy than LSTM in sentiment classification.
